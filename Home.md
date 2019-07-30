@@ -6,8 +6,8 @@
 > Use this template to populate your Project's README.md file.
 ***
 
-[How to Upload a Picture from the Sprint](https://github.com/SFDO-Sprint-2019-Detroit/Welcome/wiki/How-to-Upload-a-Picture-from-the-Sprint)
-> This step by step guide walks you through the process of uploading all the amazing Sprint goodness captured in images.
+[How to Upload Pictures into your Wiki Images Directory](https://github.com/SFDO-Sprint-2019-Philadelphia/Welcome/wiki/How-to-Upload-Pictures-into-your-Wiki-Images-Directory)
+> This step by step guide walks you through the process of uploading images into your Wiki Images Directory for use in Wiki-created content.
 ***
 
 [Sample Sprint Project README.md file for Github: Admin Soft Skills](https://github.com/SFDO-Sprint-2019-Detroit/Welcome/wiki/Sample-Sprint-Project-README.md-file:-Admin-Soft-Skills)
