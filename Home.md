@@ -2,7 +2,7 @@
 
 ### Here you will find a list of resources to help you navigate through your Sprint experience.
 
-[Project README template](https://github.com/SFDO-Sprint-2019-Detroit/Welcome/wiki/Project-README.md-file-template)
+[Project README template](https://github.com/SFDO-Sprint-2019-Philadelphia/Welcome/wiki/Project-README.md-file-template)
 > Use this template to populate your Project's README.md file.
 ***
 
