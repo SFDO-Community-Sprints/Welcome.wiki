@@ -3,21 +3,24 @@ Choose a self-explaining name for your project.
 
 ### Project Description
 Let people know what your project can do and the intended benefits. 
+* What is the "Big Dreamin" Idea that sparked this project?
+* Indicate if there are any existing Hub Ideas, or product Issues/Bugs that you're solving for. 
+* What is the intended purpose for your project? Ie. How do you want your solution to be distributed back into the Community?
+* Where can we find additional information on your project? Ie. do you have supporting code in another Repo, do you have documentation in Google, your repo's Wiki, etc.? Be sure to include (or at least links to) all supporting material here. If it's not in your project Repo, it will get lost.
+* What is the ultimate vision for this project, AKA it's Roadmap?
 
 ### Project Audience
-Indicate who would find the most value in the use of this project.
+Who would find the most value in the use of this project, and which vertical does it support (NGO, EDU, Both, etc.)
 
 ### Project Team
-
-* Team Leader:
+Help us give you the thanks you deserve! Please ensure that all contributing members of the team are included!
+* Team Leader(s):
+* GitHub Scribe(s):
 * List of Contributors:
 
 ### Project Team Accomplishments
 What did the Project Team accomplished during the Sprint?
 
-### Contributing
+### Future Contributions (AKA what were you unable to finish at the Sprint)
 If someone were to contribute to this project at the next Sprint what would you want them to work on to move this project forward?<br><br>
-**Important**: If you have specific asks to help move this project forward be sure to create separate Issues for each and add the label of "help wanted".
-
-### Project Roadmap
-What is the ultimate vision for this project?
+**Important**: If you have specific asks to help move this project forward we would recommend that you list them here, but also create separate Issues for each and add the label of "help wanted". This is a well-worn best practice for projects living in GitHub.
