@@ -1,27 +1,26 @@
 ### Project Name
 Choose a self-explaining name for your project.
 
+### Project Team
+Help us give you the thanks you deserve! Please ensure that all contributing members of the team are included!
+* Team Leader(s):
+* GitHub Scribe(s):
+* List of all Contributors:
+
 ### Project Vision
 Let people know what the value and intended benefits of your project are. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
 * Who will be using your project?
 * Two years from now, how do you see people using your project?
 
-Use these questions to form a clear vision statement of 3-5 sentences (rough guideline).
+Use these questions to form a clear vision statement of 3-5 sentences (rough guideline). 
+
+Having trouble? Salesforce.org staff are here to help! Use one of your table's request signs and/or post in the Quip Chat to seek help, and we'll pop by.
 
 
 ### Project Resources
 * Indicate if there are any existing Hub Ideas, or product Issues/Bugs that you're solving for. 
 * Where can we find additional information on your project? Ie. do you have supporting code in another Repo, do you have documentation in Google, your repo's Wiki, etc.? Be sure to include (or at least links to) all supporting material here. If it's not in your project Repo, it will get lost.
-
-### Project Audience
-Who would find the most value in the use of this project, and which vertical does it support (NGO, EDU, Both, etc.)
-
-### Project Team
-Help us give you the thanks you deserve! Please ensure that all contributing members of the team are included!
-* Team Leader(s):
-* GitHub Scribe(s):
-* List of all Contributors:
 
 ### Project Team Accomplishments
 What did the Project Team accomplished during the Sprint?
