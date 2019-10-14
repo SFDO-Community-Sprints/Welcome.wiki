@@ -2,10 +2,13 @@
 Choose a self-explaining name for your project.
 
 ### Project Vision
-Let people know what your project can do and the intended benefits. Successful projects will have a strong Vision for their project. This is the most important step in planning your project. Make sure to spend time on these steps before thinking about solutioning:
-* What is the "Big Dreamin" Idea that sparked this project?
-* What is the ultimate vision for this project? 
-* What is the intended purpose for your project? Ie. How do you want your solution to be distributed back into the Community?
+Let people know what the value and intended benefits of your project. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
+* What is the big problem that your project is trying to solve?
+* Who will be using your project?
+* Two years from now, how do you see people using your project?
+
+Use these questions to form a clear vision statement of 3-5 sentences (rough guideline).
+
 
 ### Project Resources
 * Indicate if there are any existing Hub Ideas, or product Issues/Bugs that you're solving for. 
