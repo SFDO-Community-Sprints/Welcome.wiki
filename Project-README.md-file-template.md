@@ -7,7 +7,7 @@ Help us give you the thanks you deserve! Please ensure that all contributing mem
 * GitHub Scribe(s):
 * List of all Contributors:
 
-### Project Vision
+### Project Vision (Make this your first task as a team)
 Let people know what the value and intended benefits of your project are. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
 * Who will be using your project?
