@@ -7,15 +7,15 @@ Help us give you the thanks you deserve! Please ensure that all contributing mem
 * GitHub Scribe(s):
 * List of all Contributors:
 
-### Project Vision (Make this your first task as a team)
-Let people know what the value and intended benefits of your project are. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
+### Project Vision (Your first task as a team)
+Let people know what the value and intended benefits of your project are. The most successful projects will have an extremely clear and well-articulated vision. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
 * Who will be using your project?
-* Two years from now, how do you see people using your project?
+* A year from now, how do you see people describing your project?
 
 Use these questions to form a clear vision statement of 3-5 sentences (rough guideline). 
 
-Having trouble? Salesforce.org staff are here to help! Use one of your table's request signs and/or post in the Quip Chat to seek help, and we'll pop by.
+Having trouble? Salesforce.org staff and your fellow sprinters are here to help! Use one of your table's request signs and/or post in the Quip Chat to seek help, and we'll pop by.
 
 
 ### Project Resources
