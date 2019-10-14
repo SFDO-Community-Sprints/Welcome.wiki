@@ -2,7 +2,7 @@
 Choose a self-explaining name for your project.
 
 ### Project Vision
-Let people know what the value and intended benefits of your project. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
+Let people know what the value and intended benefits of your project are. The most successful projects will have extremely clear and well-articulated visions. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
 * Who will be using your project?
 * Two years from now, how do you see people using your project?
