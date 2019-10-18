@@ -1,19 +1,13 @@
 ### Project Name
-Engagement Plans 2.0
+What is the name of your project?
 
 ### Project Team
 Help us give you the thanks you deserve! Please ensure that all contributing members of the team are included!
-* Team Leader(s): Annette Pretorius
-* GitHub Scribe(s): Viv Yeung
+* Team Leader(s): 
+* GitHub Scribe(s): 
 * List of all Contributors:
-Greer Zimmerman
-Michael Betty
-Alison Letts
-Justin Gilmore
-Jeff Putthoff
 
 ### Project Vision (Your first task as a team)
-Expanding and leveraging Engagement Plan functionality for uses outside of fundraising.
 
 Let people know what the value and intended benefits of your project are. The most successful projects will have an extremely clear and well-articulated vision. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
