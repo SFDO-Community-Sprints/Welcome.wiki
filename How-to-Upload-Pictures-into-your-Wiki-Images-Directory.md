@@ -1,7 +1,7 @@
 ## How to Upload Pictures into your Wiki Images Directory :camera:
 
 ### Assumptions
-> You've completed [step 3](https://github.com/SFDO-Sprint-2019-Philadelphia/Welcome#step-3-create-a-directory-folder-in-your-project-repository-in-support-of-wiki-documentation) of the Welcome repo!
+> You've completed [this optional step](https://github.com/SFDO-Community-Sprints/Welcome#optional-create-a-directory-folder-in-your-project-repository-in-support-of-wiki-images).
 
 ### Before you upload we have some Pro Tips!
 
