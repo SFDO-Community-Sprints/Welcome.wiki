@@ -16,8 +16,3 @@
 
 [Github Guides, Videos & Help Resources](https://github.com/SFDO-Sprint-2019-Philadelphia/Welcome/wiki/Editing-Github-Guides,-Videos-&-Help-Resources)
 > A list of Github resources to help guide you in powerful collaboration.
-
-## 2019 Sprints
-> If you are interested in reviewing what was done at past Sprints please take a moment to click on the link below.
-
-[SFDO-Sprint-2019-Detroit](https://github.com/SFDO-Sprint-2019-Detroit) - This Organization is for community projects stemming from the Salesforce.org Open Source Community Sprint in Detroit, MI (July 10th-12th, 2019)
