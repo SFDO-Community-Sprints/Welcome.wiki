@@ -2,12 +2,12 @@
 What is the name of your project?
 
 ### Project Team
-Help us give you the thanks you deserve! Please ensure that all contributing members of the team are included!
+Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
 * Team Leader(s): 
 * GitHub Scribe(s): 
 * List of all Contributors:
 
-### Project Vision (Your first task as a team)
+### Project Vision (Please make this your first task as a team)
 
 Let people know what the value and intended benefits of your project are. The most successful projects will have an extremely clear and well-articulated vision. Answer these questions before you start talking about solutions:
 * What is the big problem that your project is trying to solve?
@@ -19,12 +19,12 @@ Use these questions to form a clear vision statement of 3-5 sentences (rough gui
 Having trouble? Salesforce.org staff and your fellow sprinters are here to help! Use one of your table's request signs and/or post in the Quip Chat to seek help, and we'll pop by.
 
 
-### Project Resources
+### Project Resources (It's ok if you'd prefer to type all the things in Google docs, Quip, or your word processor of choice, just please make sure you include links to your work here in Github. We need a source of truth, and for now that's here in GitHub.)
 * Indicate if there are any existing Hub Ideas, or product Issues/Bugs that you're solving for. 
 * Where can we find additional information on your project? Ie. do you have supporting code in another Repo, do you have documentation in Google, your repo's Wiki, etc.? Be sure to include (or at least links to) all supporting material here. If it's not in your project Repo, it will get lost.
 
 ### Project Team Accomplishments
-What did the Project Team accomplished during the Sprint?
+What did the Project Team get done during the Sprint?
 
 ### Future Contributions (AKA what were you unable to finish at the Sprint)
 Often, it takes multiple Sprints to contribute an idea back into the Community. What happens at a Sprint does not stay at a Sprint! If someone were to contribute to this project at the next Sprint what would you want them to work on to move this project forward?<br><br>
