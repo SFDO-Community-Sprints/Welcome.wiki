@@ -18,30 +18,30 @@ Salesforce.org Open Source Program Managers (Cori and Jace) assign Topics to eac
 ### Project Theme
 Defines a high-level delivery goal for a given project.
 
-* project-theme-packaged-app-or-component 
-* project-theme-technical-documentation
-* project-theme-video
-* project-theme-best-practice-article-or-blog
-* project-theme-community-development
+* packaged-app-or-component 
+* technical-documentation
+* video
+* best-practice-article-or-blog
+* community-development
 
 ### Project Status
 Defines the state of a given project.
 
-* project-status-contributor-ready
-* project-status-not-enough-information 
-* project-status-has-stalled
-* project-status-project-is-complete
+* contributor-ready
+* not-enough-information 
+* has-stalled
+* is-complete
 
 ### Contributor Roles Needed
 Defines the roles needed to support the project.
 
-* contributor-roles-needed-coder-developer
-* contributor-roles-needed-documentation-writer
-* contributor-roles-needed-QA-tester
-* contributor-roles-needed-User-Stories
-* contributor-roles-needed-leader-project-manager
-* contributor-roles-needed-thought-leader
-* contributor-roles-needed-volunteers
+* coder-developer
+* documentation-writer
+* QA-tester
+* User-Stories
+* leader-project-manager
+* thought-leader
+* volunteers
 
 ### Vertical
 Defines the vertical associated with the project.
