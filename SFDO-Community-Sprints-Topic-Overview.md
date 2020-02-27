@@ -1,3 +1,8 @@
+## What is a Topic?
+Github defines Topics as labels that create subject-based connections between GitHub repositories and let you explore projects by type, technology, and more.
+
+We are using Github Topics in the same way but you can see Topics as visual indicators of a projects' overall theme, status, contributor needs, and vertical.
+
 ## Why are we using Topics?
 Our open source community needs a way to quickly and efficiently explore repositories in order to find projects that are active, ready for contribution, and that interest them because they meet a particular vertical.
 
