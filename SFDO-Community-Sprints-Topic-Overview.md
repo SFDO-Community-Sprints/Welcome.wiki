@@ -37,8 +37,8 @@ Defines the roles needed to support the project.
 
 * coder-developer
 * documentation-writer
-* QA-tester
-* User-Stories
+* qa-tester
+* user-stories
 * leader-project-manager
 * thought-leader
 * volunteers
