@@ -46,6 +46,6 @@ Defines the roles needed to support the project.
 ### Vertical
 Defines the vertical associated with the project.
 
-* vertical-nonprofit
-* vertical-education
-* vertical-no-specific-vertical
+* nonprofit
+* education
+* no-specific-vertical
