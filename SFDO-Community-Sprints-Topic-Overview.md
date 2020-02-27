@@ -9,7 +9,7 @@ Our open source community needs a way to quickly and efficiently explore reposit
 Github Topics can be used to help people find and contribute to your project before, during, and after a Sprint.
 
 ## Who assigns Topics?
-Salesforce.org Open Source Program Managers (Cori and Jace) assign Topics to each project prior to a Sprint. We assign Topics based on whether or not we can clearly articulate a Projects Theme, Current Status, and Vertical from the README.md file.
+Salesforce.org Open Source Program Managers assign Topics to each project prior to a Sprint. We assign Topics based on whether or not we can clearly articulate a Projects Theme, Current Status, and Vertical from the README.md file.
 
 **Note**: If you feel a Topic is inaccurate and/or needs updating for a given project feel free to email opensource@salesforce.org along with a link to the repo and a rationale for your request.
 
