@@ -9,7 +9,10 @@ Our open source community needs a way to quickly and efficiently explore reposit
 Github Topics can be used to help people find and contribute to your project before, during, and after a Sprint.
 
 ## Who assigns Topics?
-Salesforce.org Open Source Program Managers assign Topics to each project prior to a Sprint. We assign Topics based on whether or not we can clearly articulate a Projects Theme, Current Status, and Vertical from the README.md file.
+Salesforce.org Open Source Program Managers assign Topics to each project prior to a Sprint. 
+
+## How are Topics assigned?
+Open Source Program Managers assign Topics based on the information located in a Project's README.md file. To review the requirements of a README file [click here](https://github.com/SFDO-Community-Sprints/Welcome/wiki/Project-README.md-file-template).
 
 **Note**: If you feel a Topic is inaccurate and/or needs updating for a given project feel free to email opensource@salesforce.org along with a link to the repo and a rationale for your request.
 
@@ -59,3 +62,4 @@ Defines the vertical associated with the project.
 * detroit-sfdosprint
 * philly-sfdosprint
 * atlanta-sfdosprint
+
