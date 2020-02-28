@@ -18,38 +18,41 @@ Salesforce.org Open Source Program Managers assign Topics to each project prior 
 ### Project Theme
 Defines a high-level delivery goal for a given project.
 
-* packaged-app-or-component 
-* technical-documentation
-* video
-* best-practice-article-or-blog
-* community-development
-* oscommons-project
+* theme-packaged-app-or-component
+* theme-technical-documentation
+* theme-video
+* theme-best-practice-article-or-blog
+* theme-community-ecosystem
 
 ### Project Status
 Defines the state of a given project.
 
-* contributor-ready
-* not-enough-information 
-* has-stalled
-* is-complete
+* status-contributor-ready
+* status-not-enough-information
+* status-stalled
+* status-complete
 
 ### Contributor Roles Needed
 Defines the roles needed to support the project.
 
-* coder-developer
-* documentation-writer
-* qa-tester
-* user-stories
-* leader-project-manager
-* thought-leader
-* volunteers
+* need-developer
+* need-doc-writer
+* need-qa-tester
+* need-user-stories
+* need-project-leader
+* need-thought-leader
+* need-general-volunteers
 
 ### Vertical
 Defines the vertical associated with the project.
 
-* nonprofit
-* education
-* no-specific-vertical
+* vertical-nonprofit
+* vertical-education
+* vertical-other
+
+### OS Commons Projects
+
+* open-source-commons-official
 
 ### Sprints
 
