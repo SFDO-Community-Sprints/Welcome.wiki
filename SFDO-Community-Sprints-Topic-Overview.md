@@ -53,7 +53,6 @@ Defines the vertical associated with the project.
 
 ### Sprints
 
-* longbeach-sfdosprint
 * detroit-sfdosprint
 * philly-sfdosprint
 * atlanta-sfdosprint
