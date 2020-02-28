@@ -23,6 +23,7 @@ Defines a high-level delivery goal for a given project.
 * video
 * best-practice-article-or-blog
 * community-development
+* oscommons-project
 
 ### Project Status
 Defines the state of a given project.
@@ -49,3 +50,10 @@ Defines the vertical associated with the project.
 * nonprofit
 * education
 * no-specific-vertical
+
+### Sprints
+
+* longbeach-sfdosprint
+* detroit-sfdosprint
+* philly-sfdosprint
+* atlanta-sfdosprint
