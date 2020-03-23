@@ -62,5 +62,5 @@ Defines the vertical associated with the project.
 * amsterdam-sfdosprint-2019
 * detroit-sfdosprint-2019
 * philly-sfdosprint-2019
-* atlanta-sfdosprint-2020
+* virtual-sfdosprint-March-2020
 
