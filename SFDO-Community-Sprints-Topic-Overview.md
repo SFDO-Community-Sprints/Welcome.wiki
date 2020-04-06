@@ -51,7 +51,7 @@ Defines the vertical associated with the project.
 
 * vertical-nonprofit
 * vertical-education
-* vertical-other
+* vertical-general
 
 ### OS Commons Projects
 
