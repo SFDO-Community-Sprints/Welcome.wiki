@@ -10,11 +10,17 @@ How would you define the audience for your project? For example, nonprofits, edu
 ### Hub Group Link
 We encourage you to bring this project conversation to the Power of us Hub! Please include a link to your Hub group here so others can find you and continue the conversation later.
 
-### Project Team
+### Current Project Team
 Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
 * Team Leader(s): 
 * GitHub Scribe(s): 
 * List of all Contributors:
+
+### Past Project Team Members
+
+Full Name          | Team Role             | Github Username              | Sprint
+------------       | -------------         | -------------                | -------------
+ENTER NAME HERE    | ENTER TEAM ROLE HERE  | ENTER GITHUB USERNAME HERE   | ENTER LOCATION+YEAR HERE
 
 ### Project Vision (Please make this your first task as a team)
 
