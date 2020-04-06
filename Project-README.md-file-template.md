@@ -18,7 +18,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 
 ### Past Project Team Members
 
-Full Name          | Team Role             | Github Username              | Sprint
+Full Name          | Team Role             | Github Username              | Sprint(s)
 ------------       | -------------         | -------------                | -------------
 ENTER NAME HERE    | ENTER TEAM ROLE HERE  | ENTER GITHUB USERNAME HERE   | ENTER LOCATION+YEAR HERE
 
