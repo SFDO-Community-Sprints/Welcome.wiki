@@ -57,6 +57,10 @@ Defines the vertical associated with the project.
 
 * open-source-commons-official
 
+### Metecho Project
+
+* Metecho
+
 ### Sprints
 
 **2020 Sprints**
