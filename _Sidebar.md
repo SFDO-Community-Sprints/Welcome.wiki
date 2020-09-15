@@ -1,6 +1,9 @@
 ### [SFDO Community Sprints Wiki Home](./Home)
 
- #### Templates
+#### Power of US Hub 
+* [Request Access](https://github.com/SFDO-Community-Sprints/Welcome/wiki/Request-Access-to-the-Power-of-US-Hub): Use this information to submit your request to join the Power of US Hub. Power of US Hub access is required in order to take part in a Salesforce.org Open Source Community Sprint.
+
+#### Templates
   * [Project README](https://github.com/SFDO-Sprint-2019-Philadelphia/Welcome/wiki/Project-README.md-file-template): Use this template after creating a new Project repository.
 
  #### Github Resources
