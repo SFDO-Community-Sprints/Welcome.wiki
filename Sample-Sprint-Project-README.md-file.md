@@ -3,7 +3,8 @@ This is a sample README.md file you can use to update your project. New project 
 # Project Name
 Please replace with your projects name
 
-# Project Vision & Goals
+# Project Overview
+## Vision & Goals
 Please replace with your projects vision.
 * Goal 1
 * Goal 2
