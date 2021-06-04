@@ -9,10 +9,10 @@ Please replace with your projects vision.
 * Goal 1
 * Goal 2
 
-### Project Vertical
+## Project Vertical
 Please replace with Nonprofit, Education, or Other (if Other, explain further)
 
-### Hub Group Link
+## Hub Group Link
 Please replace with the URL for your Power of Us Hub and/or Trailblazer Community group.
 
 # Current Project Team & Accomplishments
