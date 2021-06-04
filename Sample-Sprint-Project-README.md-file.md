@@ -14,15 +14,16 @@ Please replace with Nonprofit, Education, or Other (if Other, explain further)
 ### Hub Group Link
 Please replace with the URL for your Power of Us Hub and/or Trailblazer Community group.
 
-### Current Project Team
+## Current Project Team
+
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
 Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
 Enter persons name   | Contributor   |                                                    | Enter working group name
 
-## Sprint (DATE):
+### Sprint (DATE)
 
-# Project Team Accomplishments
+### Project Team Accomplishments
 Please replace with the tasks you team was able to accomplish during the Sprint event.
 
 ### Past Project Teams
