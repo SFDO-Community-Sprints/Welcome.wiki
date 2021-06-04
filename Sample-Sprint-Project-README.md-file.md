@@ -20,7 +20,7 @@ Full Name            | Team Role     | Github Username                          
 Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
 Enter persons name   | Contributor   |                                                    | Enter working group name
 
-##Sprint (DATE):
+## Sprint (DATE):
 
 # Project Team Accomplishments
 Please replace with the tasks you team was able to accomplish during the Sprint event.
