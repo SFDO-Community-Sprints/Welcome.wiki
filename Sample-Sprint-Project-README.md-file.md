@@ -1,58 +1,56 @@
-This is a sample README.md file based on the [Transfer Equivalency](https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency) project established during the Detroit, MI Sprint in 2019.
+This is a sample README.md file you can use to update your project. New project repos will use this template when they are created.
 
 ### Project Name
-Transfer Equivalency
+Please replace with your projects name
 
-### Project Theme
-This project is an app meant to help institutions search for course and credit transfer equivalency between institutions.
+### Project Vision & Goals
+Please replace with your projects vision.
+* Goal 1
+* Goal 2
 
 ### Project Vertical
-Education
+Please replace with Nonprofit, Education, or Other (if Other, explain further)
 
 ### Hub Group Link
-https://powerofus.force.com/s/group/0F91E000000brOzSAI/transfer-equivalency
+Please replace with the URL for your Power of Us Hub and/or Trailblazer Community group.
 
 ### Current Project Team
-* Team Leader(s): [Eric Kenney](https://github.com/IAmEricKenney)
-* GitHub Scribe(s): 
-* List of all Contributors: [Starley Flynn](https://github.com/StarleyFlynn), [Kim Schaefges](https://github.com/kschaefges), [Corey Snow](https://github.com/csnow-storm), [Marc Beaulieu](https://github.com/SoundSkulptor), [Jace Bryan](https://github.com/jacebryan)
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
+Enter persons name   | Contributor   |                                                    | Enter working group name
 
-### Past Project Team
-Full Name       | Github Username                                      | Sprint(s)               
-------------    | -------------                                        | -------------   
-Ethan Savage    | [Ejsavage](https://github.com/Ejsavage)              | Detroit 2019
-Tiago Ruivo     | [tiagoruivo](https://github.com/tiagoruivo)          | Detroit 2019
-Robert Watson   | [robertbwatson](https://github.com/robertbwatson)    | Detroit 2019
-Margaret Fako   | [margaretfako](https://github.com/margaretfako)      | Detroit 2019
-Ryan Klein      | [kleinryan](https://github.com/kleinryan)            | Detroit 2019
-Zach Field      | [P0und-cake](https://github.com/P0und-cake)          | Detroit 2019
-Scott Lieberman | [ScottLiebermnn](https://github.com/ScottLiebermn)   | Detroit 2019
-Corey Rittvo    | [coreyrittvo](https://github.com/coreyrittvo)        | Detroit 2019
-Dave Lea        | [Dave-SFDO](https://github.com/Dave-SFDO)            | Detroit 2019
-Haley Gould     | [haleymgould](https://github.com/haleymgould)        | Detroit 2019
-Victoria Tang   | [vtangToD](https://github.com/vtangToD)              | Detroit 2019
-Kathy Zimmerman | [KathyZimmerman](https://github.com/KathyZimmerman)  | Philadelphia 2019
-Matthew Blanski | [MatthewBlanski](https://github.com/MatthewBlanski)  | Philadelphia 2019
+##Sprint (DATE):
 
-### Project Vision (Please make this your first task as a team)
-When students want to transfer from one institution to another, they want to know how their course history will transfer to equivalent course credit at the desired institution. This project creates a schema to capture the information about transfer equivalency: details about the course at the originating institution, details about the course at the destination institution, how many transfer credits a course is worth, a history of course transfer information, and other course details.
+# Project Team Accomplishments
+Please replace with the tasks you team was able to accomplish during the Sprint event.
 
-### Project Resources
-Documentation can be found in the repository [wiki](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki):
-* [Welcome to Transfer Equivalency](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki/Welcome-to-Transfer-Equivalency)
-* [Setup Transfer Equivalency](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki/Setup-Transfer-Equivalency)
-* [Use Cases](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki/Use-Cases)
-* [Entity Relationship Diagram](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki/Entity-Relationship-Diagram)
-* [Requirements Mapping & Process Flows](https://github.com/SFDO-Community-Sprints/transfer-equivalency/wiki/Requirements-Mapping-&-Process-Flows)
+### Past Project Teams
+We recommend creating a Wiki page for past Sprint Event volunteers (per Sprint), and that Sprints goals, accomplishments, etc. Here's a good example: https://github.com/SFDO-Community-Sprints/DataGenerationToolkit. If you prefer to add this information to the readme file, here's a good example of formatting you can use: https://github.com/SFDO-Community-Sprints/Admin-Skills-and-Nonprofit-Salesforce-Teams
 
-### Project Team Accomplishments
-The project created a schema, some record types, and an outline of the setup guide.
+##Sprint (DATE):
+
+# Project Team Accomplishments
+Please replace with the tasks you team was able to accomplish during the Sprint event.
+
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
+Enter persons name   | Contributor   |                                                    | Enter working group name
+
+##Sprint (DATE):
+
+# Project Team Accomplishments
+Please replace with the tasks you team was able to accomplish during the Sprint event.
+
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
+Enter persons name   | Contributor   |                                                    | Enter working group name
+
+
+### Project Resources and Documentation
+Documentation can be found in the repository [wiki] (URL for wiki where docs are stored)
 
 ### Future Contributions (AKA what were you unable to finish at the Sprint)
-See the [Issues](https://github.com/SFDO-Community-Sprints/transfer-equivalency/issues) tab for open enhancements. Feel free to add additional suggestions and use cases!
-
-### Roadmap
-Students will be able to see how their courses transfer to the destination institution. This database of transfer equivalencies is exposed to students so students can "window shop" to see how their existing credits could transfer to different institutions.
-
-### Project Documentation
-Documentation can be found in the repository [wiki](https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/wiki)
+Replace with the goals your team would like to continue working on next time.
